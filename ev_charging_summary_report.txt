@@ -1,0 +1,17 @@
+
+
+   EV CHARGING ANALYTICS REPORT
+
+========================================
+
+Total Charging Sessions: 5000
+Total Energy Consumed: 90566.45 kWh
+Total Revenue: INR 1246897.33
+Average Charging Duration: 66.05 minutes
+
+City with Most Charging Sessions: Delhi
+Most Used Charger Type: DC Fast
+
+========================================
+END OF REPORT
+
