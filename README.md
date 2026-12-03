@@ -116,13 +116,12 @@ Dataset file: `ev_charging_dataset.csv`
 
 ## Project Folder Structure
 
-EV_Charging_Analytics/
-├── Dashboard/
-├── Dataset/
-├── PowerBI/
-├── Python/
-├── SQL/
-└── README.md
+- Dashboard
+- Dataset
+- PowerBI
+- Python
+- SQL
+- README.md
 
 ## Conclusion
 
