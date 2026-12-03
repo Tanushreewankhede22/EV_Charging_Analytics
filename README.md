@@ -75,3 +75,24 @@ SQL was used to query and analyze EV charging session data.
 ## SQL File
 
 - `ev_charging_analysis.sql` — SQL queries used for data analysis.
+
+- ## Power BI Dashboard Details
+
+The project includes four interactive dashboard pages:
+
+1. EV Charging Overview
+2. Charging Behaviour Analysis
+3. Revenue Analysis
+4. Key Business Insights
+
+### Dashboard Features
+- Interactive city and charger type filters
+- Energy consumption analysis
+- Revenue performance analysis
+- Charging station metrics
+- Charging trends by hour, day, and month
+- Key business insights and KPIs
+
+## Power BI File
+
+- `ev_charging_analysis.pbix` — Interactive Power BI dashboard.
