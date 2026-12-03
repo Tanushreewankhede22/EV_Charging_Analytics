@@ -96,3 +96,20 @@ The project includes four interactive dashboard pages:
 ## Power BI File
 
 - `ev_charging_analysis.pbix` — Interactive Power BI dashboard.
+
+- ## Dataset Description
+
+The dataset contains EV charging session records with information such as:
+
+- Session ID and date
+- City and charging station
+- Charger type and vehicle type
+- Energy consumed (kWh)
+- Charging duration
+- Battery start and end percentage
+- Traffic and weather conditions
+- Station utilization rate
+- Charging price, discount, and revenue
+- Payment method and session status
+
+Dataset file: `ev_charging_dataset.csv`
