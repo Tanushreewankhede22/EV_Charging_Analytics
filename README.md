@@ -1,5 +1,13 @@
 # EV Charging Analytics Dashboard
 
+## About This Project
+
+An end-to-end EV Charging Data Analytics project built using SQL, Python, and Microsoft Power BI.
+
+This project explores electric vehicle charging sessions to identify trends in energy consumption, charging behaviour, revenue generation, and charging station performance.
+
+It demonstrates practical data analysis, data visualization, and business intelligence skills.
+
 ## Project Overview
 This project analyzes electric vehicle (EV) charging sessions
 to understand charging patterns, energy consumption, and revenue.
@@ -8,6 +16,16 @@ to understand charging patterns, energy consumption, and revenue.
 - SQL
 - Microsoft Power BI
 - Data Visualization
+
+## Skills & Technologies
+
+- **SQL:** Database querying and data analysis
+- **Python:** Data analysis and automation
+- **Pandas:** Data manipulation
+- **Matplotlib:** Data visualization
+- **Power BI:** Interactive dashboards and reporting
+- **MySQL:** Database management
+- **GitHub:** Version control and project documentation
 
 ## Dashboard Pages
 1. EV Charging Overview
