@@ -59,7 +59,7 @@ Python is used to analyze EV charging session data and generate visualizations.
 - "ev_charging_summary_report.txt" — Business summary report
 - PNG files — Generated charts
 
-- ## SQL Data Analysis
+## SQL Data Analysis
 
 SQL was used to query and analyze EV charging session data.
 
@@ -76,7 +76,7 @@ SQL was used to query and analyze EV charging session data.
 
 - `ev_charging_analysis.sql` — SQL queries used for data analysis.
 
-- ## Power BI Dashboard Details
+## Power BI Dashboard Details
 
 The project includes four interactive dashboard pages:
 
@@ -97,7 +97,7 @@ The project includes four interactive dashboard pages:
 
 - `ev_charging_analysis.pbix` — Interactive Power BI dashboard.
 
-- ## Dataset Description
+## Dataset Description
 
 The dataset contains EV charging session records with information such as:
 
@@ -116,7 +116,6 @@ Dataset file: `ev_charging_dataset.csv`
 
 ## Project Folder Structure
 
-```text
 EV_Charging_Analytics/
 ├── Dashboard/
 ├── Dataset/
