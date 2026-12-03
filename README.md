@@ -58,3 +58,20 @@ Python is used to analyze EV charging session data and generate visualizations.
 - "ev_charging_dataset.csv" — Dataset used for analysis
 - "ev_charging_summary_report.txt" — Business summary report
 - PNG files — Generated charts
+
+- ## SQL Data Analysis
+
+SQL was used to query and analyze EV charging session data.
+
+### Analysis Performed
+- Total charging sessions
+- Total energy consumption
+- Total revenue generated
+- City-wise charging analysis
+- Charger type analysis
+- Charging trends and patterns
+- Revenue analysis
+
+## SQL File
+
+- `ev_charging_analysis.sql` — SQL queries used for data analysis.
