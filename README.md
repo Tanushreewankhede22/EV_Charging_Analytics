@@ -70,6 +70,15 @@ Python is used to analyze EV charging session data and generate visualizations.
 - Energy Consumption by Charger Type
 - Revenue by City
 
+### Charging Sessions by City
+![Charging Sessions by City](charging_sessions_by_city.png)
+
+### Energy Consumption by Charger Type
+![Energy by Charger Type](energy_by_charger_type.png)
+
+### Revenue by City
+![Revenue by City](revenue_by_city.png)
+
 ## Output Files
 
 - "ev_charging_analysis.py" — Python analysis script
