@@ -113,3 +113,14 @@ The dataset contains EV charging session records with information such as:
 - Payment method and session status
 
 Dataset file: `ev_charging_dataset.csv`
+
+## Project Folder Structure
+
+```text
+EV_Charging_Analytics/
+├── Dashboard/
+├── Dataset/
+├── PowerBI/
+├── Python/
+├── SQL/
+└── README.md
