@@ -116,6 +116,7 @@ Dataset file: `ev_charging_dataset.csv`
 
 ## Project Folder Structure
 
+'''text
 EV_Charging_Analytics/
 ├── Dashboard/
 ├── Dataset/
