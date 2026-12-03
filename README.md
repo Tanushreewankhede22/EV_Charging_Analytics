@@ -112,6 +112,20 @@ The project includes four interactive dashboard pages:
 3. Revenue Analysis
 4. Key Business Insights
 
+## Dashboard Preview
+
+### EV Charging Overview
+![Dashboard Overview](dashboard_overview.png)
+
+### Charging Behaviour Analysis
+![Charging Behaviour](charging_behaviour.png)
+
+### Revenue Analysis
+![Revenue Analysis](revenue_analysis.png)
+
+### Key Business Insights
+![Key Business Insights](key_business_insights.png)
+
 ### Dashboard Features
 - Interactive city and charger type filters
 - Energy consumption analysis
@@ -154,17 +168,3 @@ Dataset file: `ev_charging_dataset.csv`
 
 This project combines SQL, Python, and Power BI to analyze EV charging data and generate meaningful insights
 into charging behaviour, energy consumption, revenue, and station performance.
-
-## Dashboard Preview
-
-### EV Charging Overview
-![Dashboard Overview](dashboard_overview.png)
-
-### Charging Behaviour Analysis
-![Charging Behaviour](charging_behaviour.png)
-
-### Revenue Analysis
-![Revenue Analysis](revenue_analysis.png)
-
-### Key Business Insights
-![Key Business Insights](key_business_insights.png)
