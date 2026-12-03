@@ -124,3 +124,7 @@ EV_Charging_Analytics/
 ├── Python/
 ├── SQL/
 └── README.md
+
+## Conclusion
+
+This project combines SQL, Python, and Power BI to analyze EV charging data and generate meaningful insights into charging behaviour, energy consumption, revenue, and station performance.
